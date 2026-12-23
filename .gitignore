@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.key
+*.pem
+results/
+responses*.jsonl
+*.log
+.DS_Store
